@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: navMenuSync\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-01T00:00:00+00:00\n"
+"PO-Revision-Date: 2024-12-01T00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.navMenuSync.displayName"
+msgstr "Navigation Menu Synchronizer"
+
+msgid "plugins.generic.navMenuSync.description"
+msgstr "Synchronize navigation menus between journals in a multi-journal OJS installation. Copy menus, menu items, and their hierarchical structure from one journal to another."
+
+msgid "plugins.generic.navMenuSync.manage"
+msgstr "Synchronize Menus"
+
+msgid "plugins.generic.navMenuSync.syncDescription"
+msgstr "Select a source journal to copy its navigation menus to the current journal ({$currentJournal}). All menus, items, and their hierarchical structure will be duplicated."
+
+msgid "plugins.generic.navMenuSync.sourceJournal"
+msgstr "Source Journal (copy menus from)"
+
+msgid "plugins.generic.navMenuSync.selectJournal"
+msgstr "-- Select a journal --"
+
+msgid "plugins.generic.navMenuSync.clearExisting"
+msgstr "Clear existing menus before synchronization"
+
+msgid "plugins.generic.navMenuSync.clearExistingHelp"
+msgstr "If checked, all existing navigation menus, items, and assignments in the current journal will be removed before copying. If unchecked, menus in the same area will be replaced."
+
+msgid "plugins.generic.navMenuSync.preview"
+msgstr "Preview Source Menus"
+
+msgid "plugins.generic.navMenuSync.synchronize"
+msgstr "Synchronize"
+
+msgid "plugins.generic.navMenuSync.previewTitle"
+msgstr "Navigation Menus in \"{$sourceJournal}\""
+
+msgid "plugins.generic.navMenuSync.noMenusFound"
+msgstr "No navigation menus found in the selected journal."
+
+msgid "plugins.generic.navMenuSync.area"
+msgstr "Area"
+
+msgid "plugins.generic.navMenuSync.noItems"
+msgstr "No items in this menu."
+
+msgid "plugins.generic.navMenuSync.syncComplete"
+msgstr "Synchronization Complete!"
+
+msgid "plugins.generic.navMenuSync.syncSummary"
+msgstr "Navigation menus from \"{$sourceJournal}\" have been successfully copied to \"{$targetJournal}\"."
+
+msgid "plugins.generic.navMenuSync.result.menusCreated"
+msgstr "Menus created"
+
+msgid "plugins.generic.navMenuSync.result.itemsCopied"
+msgstr "Menu items copied"
+
+msgid "plugins.generic.navMenuSync.result.assignmentsCopied"
+msgstr "Menu assignments copied"
+
+msgid "plugins.generic.navMenuSync.result.menusCleared"
+msgstr "Previous menus cleared"
+
+msgid "plugins.generic.navMenuSync.refreshNote"
+msgstr "Please refresh the page or navigate to Website Settings > Navigation to see the updated menus."
+
+msgid "plugins.generic.navMenuSync.error.noSource"
+msgstr "Please select a source journal."
+
+msgid "plugins.generic.navMenuSync.error.sameJournal"
+msgstr "Source and target journals cannot be the same."
+
+msgid "plugins.generic.navMenuSync.confirmSync"
+msgstr "Are you sure you want to synchronize navigation menus? This will overwrite the current menus."
+
+msgid "plugins.generic.navMenuSync.copyMode"
+msgstr "Copy Mode"
+
+msgid "plugins.generic.navMenuSync.copyModeActive"
+msgstr "Copy only active (assigned) menu items"
+
+msgid "plugins.generic.navMenuSync.copyModeActiveHelp"
+msgstr "Only items that are currently placed in a navigation menu will be copied."
+
+msgid "plugins.generic.navMenuSync.copyModeAll"
+msgstr "Copy all items (active and unassigned)"
+
+msgid "plugins.generic.navMenuSync.copyModeAllHelp"
+msgstr "All menu items will be copied, including those not currently assigned to any menu. Unassigned items will appear in the Unassigned list in Website Settings > Navigation."
+
+msgid "plugins.generic.navMenuSync.unassignedItems"
+msgstr "Unassigned Items (not placed in any menu)"
+
+msgid "plugins.generic.navMenuSync.items"
+msgstr "items"
+
+msgid "plugins.generic.navMenuSync.noUnassignedItems"
+msgstr "No unassigned items found in the source journal."
+
+msgid "plugins.generic.navMenuSync.result.unassignedItemsCopied"
+msgstr "Unassigned items copied"
+
+msgid "plugins.generic.navMenuSync.error.unauthorized"
+msgstr "Access denied. Only site administrators can use this feature."
+
+msgid "plugins.generic.navMenuSync.error.generic"
+msgstr "An error occurred during the operation."

@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: navMenuSync\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-01T00:00:00+00:00\n"
+"PO-Revision-Date: 2024-12-01T00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.navMenuSync.displayName"
+msgstr "Gezinti Menüsü Senkronizasyonu"
+
+msgid "plugins.generic.navMenuSync.description"
+msgstr "Çoklu dergi OJS kurulumunda dergiler arasında gezinti menülerini senkronize eder. Menüleri, menü öğelerini ve hiyerarşik yapılarını bir dergiden diğerine kopyalar."
+
+msgid "plugins.generic.navMenuSync.manage"
+msgstr "Menüleri Senkronize Et"
+
+msgid "plugins.generic.navMenuSync.syncDescription"
+msgstr "Mevcut dergiye ({$currentJournal}) gezinti menülerini kopyalamak için bir kaynak dergi seçin. Tüm menüler, öğeler ve hiyerarşik yapıları kopyalanacaktır."
+
+msgid "plugins.generic.navMenuSync.sourceJournal"
+msgstr "Kaynak Dergi (menüleri kopyalanacak)"
+
+msgid "plugins.generic.navMenuSync.selectJournal"
+msgstr "-- Dergi seçin --"
+
+msgid "plugins.generic.navMenuSync.clearExisting"
+msgstr "Senkronizasyondan önce mevcut menüleri temizle"
+
+msgid "plugins.generic.navMenuSync.clearExistingHelp"
+msgstr "İşaretlenirse, mevcut dergideki tüm gezinti menüleri, öğeleri ve atamaları kopyalama öncesinde silinecektir. İşaretlenmezse, aynı alandaki menüler değiştirilecektir."
+
+msgid "plugins.generic.navMenuSync.preview"
+msgstr "Kaynak Menüleri Önizle"
+
+msgid "plugins.generic.navMenuSync.synchronize"
+msgstr "Senkronize Et"
+
+msgid "plugins.generic.navMenuSync.previewTitle"
+msgstr "\"{$sourceJournal}\" Dergisindeki Gezinti Menüleri"
+
+msgid "plugins.generic.navMenuSync.noMenusFound"
+msgstr "Seçilen dergide gezinti menüsü bulunamadı."
+
+msgid "plugins.generic.navMenuSync.area"
+msgstr "Alan"
+
+msgid "plugins.generic.navMenuSync.noItems"
+msgstr "Bu menüde öğe yok."
+
+msgid "plugins.generic.navMenuSync.syncComplete"
+msgstr "Senkronizasyon Tamamlandı!"
+
+msgid "plugins.generic.navMenuSync.syncSummary"
+msgstr "\"{$sourceJournal}\" dergisindeki gezinti menüleri \"{$targetJournal}\" dergisine başarıyla kopyalandı."
+
+msgid "plugins.generic.navMenuSync.result.menusCreated"
+msgstr "Oluşturulan menü sayısı"
+
+msgid "plugins.generic.navMenuSync.result.itemsCopied"
+msgstr "Kopyalanan menü öğesi sayısı"
+
+msgid "plugins.generic.navMenuSync.result.assignmentsCopied"
+msgstr "Kopyalanan menü ataması sayısı"
+
+msgid "plugins.generic.navMenuSync.result.menusCleared"
+msgstr "Temizlenen önceki menü sayısı"
+
+msgid "plugins.generic.navMenuSync.refreshNote"
+msgstr "Güncellenen menüleri görmek için sayfayı yenileyin veya Web Sitesi Ayarları > Gezinti bölümüne gidin."
+
+msgid "plugins.generic.navMenuSync.error.noSource"
+msgstr "Lütfen bir kaynak dergi seçin."
+
+msgid "plugins.generic.navMenuSync.error.sameJournal"
+msgstr "Kaynak ve hedef dergiler aynı olamaz."
+
+msgid "plugins.generic.navMenuSync.confirmSync"
+msgstr "Gezinti menülerini senkronize etmek istediğinizden emin misiniz? Bu işlem mevcut menülerin üzerine yazacaktır."
+
+msgid "plugins.generic.navMenuSync.copyMode"
+msgstr "Kopyalama Modu"
+
+msgid "plugins.generic.navMenuSync.copyModeActive"
+msgstr "Sadece aktif (atanmış) menü öğelerini kopyala"
+
+msgid "plugins.generic.navMenuSync.copyModeActiveHelp"
+msgstr "Yalnızca bir gezinti menüsüne yerleştirilmiş öğeler kopyalanacaktır."
+
+msgid "plugins.generic.navMenuSync.copyModeAll"
+msgstr "Tüm öğeleri kopyala (aktif ve atanmamış)"
+
+msgid "plugins.generic.navMenuSync.copyModeAllHelp"
+msgstr "Herhangi bir menüye atanmamış öğeler dahil tüm menü öğeleri kopyalanacaktır. Atanmamış öğeler Web Sitesi Ayarları > Gezinti bölümünde Atanmamışlar listesinde görünecektir."
+
+msgid "plugins.generic.navMenuSync.unassignedItems"
+msgstr "Atanmamış Öğeler (hiçbir menüye yerleştirilmemiş)"
+
+msgid "plugins.generic.navMenuSync.items"
+msgstr "öğe"
+
+msgid "plugins.generic.navMenuSync.noUnassignedItems"
+msgstr "Kaynak dergide atanmamış öğe bulunamadı."
+
+msgid "plugins.generic.navMenuSync.result.unassignedItemsCopied"
+msgstr "Kopyalanan atanmamış öğe sayısı"
+
+msgid "plugins.generic.navMenuSync.error.unauthorized"
+msgstr "Erişim reddedildi. Bu özelliği yalnızca site yöneticileri kullanabilir."
+
+msgid "plugins.generic.navMenuSync.error.generic"
+msgstr "İşlem sırasında bir hata oluştu."
