@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: navMenuSync\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-01T00:00:00+00:00\n"
-"PO-Revision-Date: 2024-12-01T00:00:00+00:00\n"
+"POT-Creation-Date: 2026-11-28T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-28T00:00:00+00:00\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: tr_TR\n"
@@ -15,31 +15,73 @@ msgid "plugins.generic.navMenuSync.displayName"
 msgstr "Gezinti Menüsü Senkronizasyonu"
 
 msgid "plugins.generic.navMenuSync.description"
-msgstr "Çoklu dergi OJS kurulumunda dergiler arasında gezinti menülerini senkronize eder. Menüleri, menü öğelerini ve hiyerarşik yapılarını bir dergiden diğerine kopyalar."
+msgstr "Çok dergili bir OJS kurulumunda gezinti menülerini dergiler arasında senkronize eder. Menüleri, menü öğelerini ve hiyerarşik yapılarını bir dergiden diğerine kopyalar."
 
 msgid "plugins.generic.navMenuSync.manage"
 msgstr "Menüleri Senkronize Et"
 
 msgid "plugins.generic.navMenuSync.syncDescription"
-msgstr "Mevcut dergiye ({$currentJournal}) gezinti menülerini kopyalamak için bir kaynak dergi seçin. Tüm menüler, öğeler ve hiyerarşik yapıları kopyalanacaktır."
+msgstr "Gezinti menülerini mevcut dergiye ({$currentJournal}) kopyalamak için bir kaynak dergi seçin. Uygulamadan önce değişiklikleri önizleyin."
 
 msgid "plugins.generic.navMenuSync.sourceJournal"
 msgstr "Kaynak Dergi (menüleri kopyalanacak)"
 
 msgid "plugins.generic.navMenuSync.selectJournal"
-msgstr "-- Dergi seçin --"
+msgstr "-- Bir dergi seçin --"
+
+msgid "plugins.generic.navMenuSync.contentMode"
+msgstr "İçerik Kapsamı"
+
+msgid "plugins.generic.navMenuSync.contentModeFull"
+msgstr "Menü yapısı ve içerik (varsayılan)"
+
+msgid "plugins.generic.navMenuSync.contentModeFullHelp"
+msgstr "Menüleri, öğeleri, özel sayfa içeriklerini ve uzak URL'leri tüm dillerde kopyalar."
+
+msgid "plugins.generic.navMenuSync.contentModeStructure"
+msgstr "Yalnız menü yapısı"
+
+msgid "plugins.generic.navMenuSync.contentModeStructureHelp"
+msgstr "Yalnız menüleri, öğe türlerini ve başlıklarını kopyalar. Özel sayfa içerikleri ve uzak URL'ler kopyalanmaz."
+
+msgid "plugins.generic.navMenuSync.advanced"
+msgstr "Gelişmiş Seçenekler"
 
 msgid "plugins.generic.navMenuSync.clearExisting"
-msgstr "Senkronizasyondan önce mevcut menüleri temizle"
+msgstr "Senkronizasyondan önce mevcut TÜM menüleri sil"
 
 msgid "plugins.generic.navMenuSync.clearExistingHelp"
-msgstr "İşaretlenirse, mevcut dergideki tüm gezinti menüleri, öğeleri ve atamaları kopyalama öncesinde silinecektir. İşaretlenmezse, aynı alandaki menüler değiştirilecektir."
+msgstr "İşaretlenirse mevcut dergideki tüm gezinti menüleri, öğeleri ve atamaları kopyalamadan önce silinir. İşaretlenmezse yalnız aynı alandaki menüler değiştirilir."
+
+msgid "plugins.generic.navMenuSync.clearExistingWarning"
+msgstr "UYARI: Bu işlem hedef dergideki TÜM gezinti menülerini ve öğelerini kalıcı olarak silecektir. Yedek olmadan geri alınamaz."
+
+msgid "plugins.generic.navMenuSync.copyMode"
+msgstr "Pasif Öğeler"
+
+msgid "plugins.generic.navMenuSync.copyModeActive"
+msgstr "Yalnız etkin (atanmış) menü öğelerini kopyala"
+
+msgid "plugins.generic.navMenuSync.copyModeActiveHelp"
+msgstr "Yalnız şu anda bir gezinti menüsüne yerleştirilmiş öğeler kopyalanır."
+
+msgid "plugins.generic.navMenuSync.copyModeAll"
+msgstr "Tüm öğeleri kopyala (etkin ve atanmamış)"
+
+msgid "plugins.generic.navMenuSync.copyModeAllHelp"
+msgstr "Hiçbir menüye atanmamış olanlar dahil tüm menü öğeleri kopyalanır."
 
 msgid "plugins.generic.navMenuSync.preview"
 msgstr "Kaynak Menüleri Önizle"
 
-msgid "plugins.generic.navMenuSync.synchronize"
-msgstr "Senkronize Et"
+msgid "plugins.generic.navMenuSync.loading"
+msgstr "Yükleniyor..."
+
+msgid "plugins.generic.navMenuSync.copyAndReplace"
+msgstr "Kopyala ve Değiştir"
+
+msgid "plugins.generic.navMenuSync.processing"
+msgstr "İşleniyor..."
 
 msgid "plugins.generic.navMenuSync.previewTitle"
 msgstr "\"{$sourceJournal}\" Dergisindeki Gezinti Menüleri"
@@ -53,53 +95,8 @@ msgstr "Alan"
 msgid "plugins.generic.navMenuSync.noItems"
 msgstr "Bu menüde öğe yok."
 
-msgid "plugins.generic.navMenuSync.syncComplete"
-msgstr "Senkronizasyon Tamamlandı!"
-
-msgid "plugins.generic.navMenuSync.syncSummary"
-msgstr "\"{$sourceJournal}\" dergisindeki gezinti menüleri \"{$targetJournal}\" dergisine başarıyla kopyalandı."
-
-msgid "plugins.generic.navMenuSync.result.menusCreated"
-msgstr "Oluşturulan menü sayısı"
-
-msgid "plugins.generic.navMenuSync.result.itemsCopied"
-msgstr "Kopyalanan menü öğesi sayısı"
-
-msgid "plugins.generic.navMenuSync.result.assignmentsCopied"
-msgstr "Kopyalanan menü ataması sayısı"
-
-msgid "plugins.generic.navMenuSync.result.menusCleared"
-msgstr "Temizlenen önceki menü sayısı"
-
-msgid "plugins.generic.navMenuSync.refreshNote"
-msgstr "Güncellenen menüleri görmek için sayfayı yenileyin veya Web Sitesi Ayarları > Gezinti bölümüne gidin."
-
-msgid "plugins.generic.navMenuSync.error.noSource"
-msgstr "Lütfen bir kaynak dergi seçin."
-
-msgid "plugins.generic.navMenuSync.error.sameJournal"
-msgstr "Kaynak ve hedef dergiler aynı olamaz."
-
-msgid "plugins.generic.navMenuSync.confirmSync"
-msgstr "Gezinti menülerini senkronize etmek istediğinizden emin misiniz? Bu işlem mevcut menülerin üzerine yazacaktır."
-
-msgid "plugins.generic.navMenuSync.copyMode"
-msgstr "Kopyalama Modu"
-
-msgid "plugins.generic.navMenuSync.copyModeActive"
-msgstr "Sadece aktif (atanmış) menü öğelerini kopyala"
-
-msgid "plugins.generic.navMenuSync.copyModeActiveHelp"
-msgstr "Yalnızca bir gezinti menüsüne yerleştirilmiş öğeler kopyalanacaktır."
-
-msgid "plugins.generic.navMenuSync.copyModeAll"
-msgstr "Tüm öğeleri kopyala (aktif ve atanmamış)"
-
-msgid "plugins.generic.navMenuSync.copyModeAllHelp"
-msgstr "Herhangi bir menüye atanmamış öğeler dahil tüm menü öğeleri kopyalanacaktır. Atanmamış öğeler Web Sitesi Ayarları > Gezinti bölümünde Atanmamışlar listesinde görünecektir."
-
 msgid "plugins.generic.navMenuSync.unassignedItems"
-msgstr "Atanmamış Öğeler (hiçbir menüye yerleştirilmemiş)"
+msgstr "Atanmamış Öğeler (hiçbir menüde yer almayan)"
 
 msgid "plugins.generic.navMenuSync.items"
 msgstr "öğe"
@@ -107,11 +104,101 @@ msgstr "öğe"
 msgid "plugins.generic.navMenuSync.noUnassignedItems"
 msgstr "Kaynak dergide atanmamış öğe bulunamadı."
 
+msgid "plugins.generic.navMenuSync.preview.targetInfo"
+msgstr "Hedef Dergi Durumu"
+
+msgid "plugins.generic.navMenuSync.preview.targetCounts"
+msgstr "Hedef dergi \"{$targetJournal}\" şu anda {$menuCount} menü ve {$itemCount} öğe içeriyor."
+
+msgid "plugins.generic.navMenuSync.preview.clearWarning"
+msgstr "Hedef dergideki TÜM menüler ve öğeler kalıcı olarak silinecek ve kaynak verilerle değiştirilecektir."
+
+msgid "plugins.generic.navMenuSync.preview.overwriteWarning"
+msgstr "Şu alanlardaki menüler değiştirilecek: "
+
+msgid "plugins.generic.navMenuSync.preview.structureOnlyNote"
+msgstr "Yalnız yapı modu: özel sayfa içerikleri ve uzak URL'ler kopyalanmayacaktır."
+
+msgid "plugins.generic.navMenuSync.confirm.checkbox"
+msgstr "Mevcut menülerin değiştirileceğini anlıyor ve yukarıdaki önizlemeyi incelediğimi onaylıyorum."
+
+msgid "plugins.generic.navMenuSync.syncComplete"
+msgstr "Senkronizasyon Tamamlandı!"
+
+msgid "plugins.generic.navMenuSync.syncSummary"
+msgstr "\"{$sourceJournal}\" dergisindeki gezinti menüleri \"{$targetJournal}\" dergisine başarıyla kopyalandı."
+
+msgid "plugins.generic.navMenuSync.result.menusCreated"
+msgstr "Oluşturulan menü"
+
+msgid "plugins.generic.navMenuSync.result.itemsCopied"
+msgstr "Kopyalanan menü öğesi"
+
+msgid "plugins.generic.navMenuSync.result.assignmentsCopied"
+msgstr "Kopyalanan menü ataması"
+
+msgid "plugins.generic.navMenuSync.result.menusCleared"
+msgstr "Silinen önceki menü"
+
 msgid "plugins.generic.navMenuSync.result.unassignedItemsCopied"
-msgstr "Kopyalanan atanmamış öğe sayısı"
+msgstr "Kopyalanan atanmamış öğe"
+
+msgid "plugins.generic.navMenuSync.refreshNote"
+msgstr "Güncellenmiş menüleri görmek için lütfen sayfayı yenileyin veya Web Sitesi Ayarları > Gezinti bölümüne gidin."
+
+msgid "plugins.generic.navMenuSync.lastOperation"
+msgstr "Son İşlem"
+
+msgid "plugins.generic.navMenuSync.restore"
+msgstr "Yedekten Geri Yükle"
+
+msgid "plugins.generic.navMenuSync.restore.info"
+msgstr "Son yedek: {$timestamp} ({$menuCount} menü, {$itemCount} öğe)"
+
+msgid "plugins.generic.navMenuSync.restore.button"
+msgstr "Son Yedeği Geri Yükle"
+
+msgid "plugins.generic.navMenuSync.restore.confirm"
+msgstr "Son yedeği geri yüklemek istediğinizden emin misiniz? Bu işlem mevcut tüm menüleri yedeklenen verilerle değiştirecektir."
+
+msgid "plugins.generic.navMenuSync.restore.complete"
+msgstr "Geri Yükleme Tamamlandı!"
+
+msgid "plugins.generic.navMenuSync.restore.summary"
+msgstr "\"{$targetJournal}\" dergisindeki gezinti menüleri yedekten ({$backupTimestamp}) geri yüklendi."
+
+msgid "plugins.generic.navMenuSync.restore.menusRestored"
+msgstr "Geri yüklenen menü"
+
+msgid "plugins.generic.navMenuSync.restore.itemsRestored"
+msgstr "Geri yüklenen öğe"
+
+msgid "plugins.generic.navMenuSync.restore.assignmentsRestored"
+msgstr "Geri yüklenen atama"
+
+msgid "plugins.generic.navMenuSync.error.noSource"
+msgstr "Lütfen bir kaynak dergi seçin."
+
+msgid "plugins.generic.navMenuSync.error.sameJournal"
+msgstr "Kaynak ve hedef dergi aynı olamaz."
 
 msgid "plugins.generic.navMenuSync.error.unauthorized"
-msgstr "Erişim reddedildi. Bu özelliği yalnızca site yöneticileri kullanabilir."
+msgstr "Erişim reddedildi. Bu özelliği yalnız site yöneticileri kullanabilir."
+
+msgid "plugins.generic.navMenuSync.error.csrf"
+msgstr "Güvenlik belirteci doğrulaması başarısız oldu. Lütfen sayfayı yenileyin ve tekrar deneyin."
+
+msgid "plugins.generic.navMenuSync.error.confirmRequired"
+msgstr "Devam etmeden önce lütfen onay kutusunu işaretleyin."
 
 msgid "plugins.generic.navMenuSync.error.generic"
 msgstr "İşlem sırasında bir hata oluştu."
+
+msgid "plugins.generic.navMenuSync.error.backupFailed"
+msgstr "Yedek oluşturulamadı. İşlem gerçekleştirilmedi."
+
+msgid "plugins.generic.navMenuSync.error.noBackup"
+msgstr "Bu dergi için yedek bulunamadı."
+
+msgid "plugins.generic.navMenuSync.confirmSync"
+msgstr "Gezinti menülerini senkronize etmek istediğinizden emin misiniz? Bu işlem mevcut menülerin üzerine yazacaktır."

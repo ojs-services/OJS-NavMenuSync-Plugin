@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: navMenuSync\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-01T00:00:00+00:00\n"
-"PO-Revision-Date: 2024-12-01T00:00:00+00:00\n"
+"POT-Creation-Date: 2026-11-28T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-28T00:00:00+00:00\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: en_US\n"
@@ -21,7 +21,7 @@ msgid "plugins.generic.navMenuSync.manage"
 msgstr "Synchronize Menus"
 
 msgid "plugins.generic.navMenuSync.syncDescription"
-msgstr "Select a source journal to copy its navigation menus to the current journal ({$currentJournal}). All menus, items, and their hierarchical structure will be duplicated."
+msgstr "Select a source journal to copy its navigation menus to the current journal ({$currentJournal}). Preview the changes before applying them."
 
 msgid "plugins.generic.navMenuSync.sourceJournal"
 msgstr "Source Journal (copy menus from)"
@@ -29,17 +29,59 @@ msgstr "Source Journal (copy menus from)"
 msgid "plugins.generic.navMenuSync.selectJournal"
 msgstr "-- Select a journal --"
 
+msgid "plugins.generic.navMenuSync.contentMode"
+msgstr "Content Scope"
+
+msgid "plugins.generic.navMenuSync.contentModeFull"
+msgstr "Menu structure and content (default)"
+
+msgid "plugins.generic.navMenuSync.contentModeFullHelp"
+msgstr "Copy menus, items, custom page content, and remote URLs in all languages."
+
+msgid "plugins.generic.navMenuSync.contentModeStructure"
+msgstr "Menu structure only"
+
+msgid "plugins.generic.navMenuSync.contentModeStructureHelp"
+msgstr "Copy menus and item types/titles only. Custom page content and remote URLs will not be copied."
+
+msgid "plugins.generic.navMenuSync.advanced"
+msgstr "Advanced Options"
+
 msgid "plugins.generic.navMenuSync.clearExisting"
-msgstr "Clear existing menus before synchronization"
+msgstr "Clear ALL existing menus before synchronization"
 
 msgid "plugins.generic.navMenuSync.clearExistingHelp"
 msgstr "If checked, all existing navigation menus, items, and assignments in the current journal will be removed before copying. If unchecked, menus in the same area will be replaced."
 
+msgid "plugins.generic.navMenuSync.clearExistingWarning"
+msgstr "WARNING: This will permanently delete ALL navigation menus and items in the target journal. This action cannot be undone without a backup."
+
+msgid "plugins.generic.navMenuSync.copyMode"
+msgstr "Passive Items"
+
+msgid "plugins.generic.navMenuSync.copyModeActive"
+msgstr "Copy only active (assigned) menu items"
+
+msgid "plugins.generic.navMenuSync.copyModeActiveHelp"
+msgstr "Only items that are currently placed in a navigation menu will be copied."
+
+msgid "plugins.generic.navMenuSync.copyModeAll"
+msgstr "Copy all items (active and unassigned)"
+
+msgid "plugins.generic.navMenuSync.copyModeAllHelp"
+msgstr "All menu items will be copied, including those not currently assigned to any menu."
+
 msgid "plugins.generic.navMenuSync.preview"
 msgstr "Preview Source Menus"
 
-msgid "plugins.generic.navMenuSync.synchronize"
-msgstr "Synchronize"
+msgid "plugins.generic.navMenuSync.loading"
+msgstr "Loading..."
+
+msgid "plugins.generic.navMenuSync.copyAndReplace"
+msgstr "Copy and Replace"
+
+msgid "plugins.generic.navMenuSync.processing"
+msgstr "Processing..."
 
 msgid "plugins.generic.navMenuSync.previewTitle"
 msgstr "Navigation Menus in \"{$sourceJournal}\""
@@ -52,6 +94,33 @@ msgstr "Area"
 
 msgid "plugins.generic.navMenuSync.noItems"
 msgstr "No items in this menu."
+
+msgid "plugins.generic.navMenuSync.unassignedItems"
+msgstr "Unassigned Items (not placed in any menu)"
+
+msgid "plugins.generic.navMenuSync.items"
+msgstr "items"
+
+msgid "plugins.generic.navMenuSync.noUnassignedItems"
+msgstr "No unassigned items found in the source journal."
+
+msgid "plugins.generic.navMenuSync.preview.targetInfo"
+msgstr "Target Journal Status"
+
+msgid "plugins.generic.navMenuSync.preview.targetCounts"
+msgstr "The target journal \"{$targetJournal}\" currently has {$menuCount} menu(s) and {$itemCount} item(s)."
+
+msgid "plugins.generic.navMenuSync.preview.clearWarning"
+msgstr "ALL menus and items in the target journal will be permanently deleted and replaced with the source data."
+
+msgid "plugins.generic.navMenuSync.preview.overwriteWarning"
+msgstr "Menus in the following areas will be replaced: "
+
+msgid "plugins.generic.navMenuSync.preview.structureOnlyNote"
+msgstr "Structure-only mode: custom page content and remote URLs will not be copied."
+
+msgid "plugins.generic.navMenuSync.confirm.checkbox"
+msgstr "I understand that existing menus will be replaced and have reviewed the preview above."
 
 msgid "plugins.generic.navMenuSync.syncComplete"
 msgstr "Synchronization Complete!"
@@ -71,8 +140,41 @@ msgstr "Menu assignments copied"
 msgid "plugins.generic.navMenuSync.result.menusCleared"
 msgstr "Previous menus cleared"
 
+msgid "plugins.generic.navMenuSync.result.unassignedItemsCopied"
+msgstr "Unassigned items copied"
+
 msgid "plugins.generic.navMenuSync.refreshNote"
 msgstr "Please refresh the page or navigate to Website Settings > Navigation to see the updated menus."
+
+msgid "plugins.generic.navMenuSync.lastOperation"
+msgstr "Last Operation"
+
+msgid "plugins.generic.navMenuSync.restore"
+msgstr "Restore from Backup"
+
+msgid "plugins.generic.navMenuSync.restore.info"
+msgstr "Last backup: {$timestamp} ({$menuCount} menus, {$itemCount} items)"
+
+msgid "plugins.generic.navMenuSync.restore.button"
+msgstr "Restore Last Backup"
+
+msgid "plugins.generic.navMenuSync.restore.confirm"
+msgstr "Are you sure you want to restore the last backup? This will replace all current menus with the backed-up data."
+
+msgid "plugins.generic.navMenuSync.restore.complete"
+msgstr "Restore Complete!"
+
+msgid "plugins.generic.navMenuSync.restore.summary"
+msgstr "Navigation menus in \"{$targetJournal}\" have been restored from the backup ({$backupTimestamp})."
+
+msgid "plugins.generic.navMenuSync.restore.menusRestored"
+msgstr "Menus restored"
+
+msgid "plugins.generic.navMenuSync.restore.itemsRestored"
+msgstr "Items restored"
+
+msgid "plugins.generic.navMenuSync.restore.assignmentsRestored"
+msgstr "Assignments restored"
 
 msgid "plugins.generic.navMenuSync.error.noSource"
 msgstr "Please select a source journal."
@@ -80,38 +182,23 @@ msgstr "Please select a source journal."
 msgid "plugins.generic.navMenuSync.error.sameJournal"
 msgstr "Source and target journals cannot be the same."
 
-msgid "plugins.generic.navMenuSync.confirmSync"
-msgstr "Are you sure you want to synchronize navigation menus? This will overwrite the current menus."
-
-msgid "plugins.generic.navMenuSync.copyMode"
-msgstr "Copy Mode"
-
-msgid "plugins.generic.navMenuSync.copyModeActive"
-msgstr "Copy only active (assigned) menu items"
-
-msgid "plugins.generic.navMenuSync.copyModeActiveHelp"
-msgstr "Only items that are currently placed in a navigation menu will be copied."
-
-msgid "plugins.generic.navMenuSync.copyModeAll"
-msgstr "Copy all items (active and unassigned)"
-
-msgid "plugins.generic.navMenuSync.copyModeAllHelp"
-msgstr "All menu items will be copied, including those not currently assigned to any menu. Unassigned items will appear in the Unassigned list in Website Settings > Navigation."
-
-msgid "plugins.generic.navMenuSync.unassignedItems"
-msgstr "Unassigned Items (not placed in any menu)"
-
-msgid "plugins.generic.navMenuSync.items"
-msgstr "items"
-
-msgid "plugins.generic.navMenuSync.noUnassignedItems"
-msgstr "No unassigned items found in the source journal."
-
-msgid "plugins.generic.navMenuSync.result.unassignedItemsCopied"
-msgstr "Unassigned items copied"
-
 msgid "plugins.generic.navMenuSync.error.unauthorized"
 msgstr "Access denied. Only site administrators can use this feature."
 
+msgid "plugins.generic.navMenuSync.error.csrf"
+msgstr "Security token validation failed. Please reload the page and try again."
+
+msgid "plugins.generic.navMenuSync.error.confirmRequired"
+msgstr "Please check the confirmation checkbox before proceeding."
+
 msgid "plugins.generic.navMenuSync.error.generic"
 msgstr "An error occurred during the operation."
+
+msgid "plugins.generic.navMenuSync.error.backupFailed"
+msgstr "Backup could not be created. The operation was not performed."
+
+msgid "plugins.generic.navMenuSync.error.noBackup"
+msgstr "No backup found for this journal."
+
+msgid "plugins.generic.navMenuSync.confirmSync"
+msgstr "Are you sure you want to synchronize navigation menus? This will overwrite the current menus."
